@@ -29,9 +29,7 @@ Warning: The following features are not present in the object: AGO2, not searchi
 [3] Find highly variable target genes with DEGs and HVGs with `find_hvtg`
 ```
 > obj <- find_hvtg(object = obj)
-```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`.
-```
+
 > obj <- find_miRNA(object = obj,
                     mir_info = mir_info,
                     mir2tar = mir2tar)
