@@ -44,10 +44,10 @@ Warning: The following features are not present in the object: AGO2, not searchi
 [++++++++++++++++++++++++++++++] Finished:100% time:00:02:16
 
 > obj_cci <- obj@cci
-> nrow(obj_cci[obj_cci$condition == "Control",])
+> nrow(obj_cci[obj_cci$condition == "Disease",])
 [1] 301
 
-> nrow(obj_cci[obj_cci$condition == "Disease",])
+> nrow(obj_cci[obj_cci$condition == "TCMtreatment",])
 [1] 194
 ```
 __Note: when there are multiple conditions in the `obj`, please set the parameter `condition` for the subsequent analysis and visulization since the default is to combine all miRNA-target interactions under different conditions for visulization__
