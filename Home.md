@@ -20,7 +20,7 @@ Bcell Myeloid Stromal   Tcell   Tumor
 > obj <- create_CellTalkTarget(sc_data = sc_data,
                         sc_celltype = sc_celltype,
                         species = "Human",
-                        condition = c(rep("Control", 250), rep("Disease", 265)),
+                        condition = c(rep("Disease", 250), rep("TCMtreatment", 265)),
                         evbiog = evbiog,
                         risc = risc,
                         ritac = ritac)
